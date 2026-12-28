@@ -1,0 +1,50 @@
+{
+  "model": "cl_podnet_s778",
+  "group": "CL",
+  "stage": "S-train",
+  "metric": "avg_acc_6tasks",
+  "value": 0.8371647000312805,
+  "baseline": 0.16421968738238016,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.1742
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 20:28:03",
+  "extra": {
+    "til": [
+      0.9896551966667175,
+      0.9710144996643066,
+      0.9842932224273682,
+      0.9208753705024719,
+      0.987075924873352,
+      0.9885807633399963
+    ],
+    "cil": [
+      0.8620689511299133,
+      0.7922705411911011,
+      0.7748691439628601,
+      0.7070707082748413,
+      0.9079160094261169,
+      0.9787928462028503
+    ],
+    "forgetting": 0.1422048330307007,
+    "ref_forgetting": 0.9718798756599426,
+    "prox": 0,
+    "scenario": "CIL",
+    "ref_sequential": 0.16421968738238016,
+    "epochs": 15,
+    "loss_curve": "mean over tasks, 100 positions",
+    "light_reimplementation": true,
+    "seed": 778,
+    "train_min": 0.7,
+    "peak_vram_gb": 0.73,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 1.4063616155762761,
+  "last10_loss": 0.42008488291578827,
+  "steps": 100,
+  "gpu_h": 0.012,
+  "end": "2026-12-28 20:28:45"
+}
