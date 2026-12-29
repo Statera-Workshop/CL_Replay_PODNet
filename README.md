@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| PODNet | no function code (learning algorithm); trained model: `perception.observed_attribute` | supervised (continual) | from_scratch, S budget | pass | 0.839 | 4 / 4 |
+| PODNet | no function code (learning algorithm); trained model: `perception.observed_attribute` | supervised (continual) | from_scratch, S budget | pass | 0.839 | 5 / 5 |
 
 ## Method
 
@@ -30,8 +30,9 @@ Value: final average accuracy over the 6 tasks, all 36 classes compete (class-in
 | 778 | `cl_podnet_s778` | 0.837 | 0.164 | 0.174 | 1.406 -> 0.420 | pass |
 | 779 | `cl_podnet_s779` | 0.837 | 0.170 | 0.180 | 1.325 -> 0.389 | pass |
 | 780 | `cl_podnet_s780` | 0.845 | 0.157 | 0.167 | 1.424 -> 0.403 | pass |
+| 781 | `cl_podnet_s781` | 0.823 | 0.157 | 0.168 | 1.405 -> 0.391 | pass |
 
-All 4 finished seeds: mean 0.840, range 0.837 - 0.845 (failed runs included).
+All 5 finished seeds: mean 0.836, range 0.823 - 0.845 (failed runs included).
 
 ![training loss](curve.png)
 
